@@ -1,0 +1,30 @@
+{
+  "claim_id": 1,
+  "source": {
+    "paper": "arXiv:2606.17316v1",
+    "anchor": "S1.Thmtheorem1",
+    "kind": "definition"
+  },
+  "statement": "A weighted set Omega is a beta-approximation preserving coreset for P if, given any alpha-approximate k-means solution S for Omega, there exists an algorithm that uses Omega and S to compute an alpha*beta-approximate k-means solution S' for P.",
+  "quantifiers": [
+    "for every alpha >= 1",
+    "for every alpha-approximate k-center solution S on Omega",
+    "there exists one lifting algorithm using only Omega and S",
+    "the lifted S' has cost_P(S') <= alpha*beta*OPT(P)"
+  ],
+  "domain": {
+    "P": "finite point set in a k-means metric instance",
+    "Omega": "weighted set",
+    "S": "k-center solution",
+    "alpha": "real, alpha >= 1",
+    "beta": "real approximation multiplier"
+  },
+  "acceptance": [
+    "source anchor and quantifiers match the paper",
+    "reference predicate exhausts every candidate solution in the declared finite domain",
+    "minimal alpha is used, which covers the full continuum alpha >= minimal_alpha by monotonicity",
+    "independent checker recomputes all costs from the certificate",
+    "a beta below the exact required value makes the verifier exit nonzero"
+  ],
+  "verdict_scope": "Exact validation of Definition 1.1 semantics and one complete finite-domain witness; this does not prove Theorems 1.2 or 1.3."
+}

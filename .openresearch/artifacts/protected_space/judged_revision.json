@@ -1,0 +1,11 @@
+{
+  "space_id": "DineshAI/9YcP7zeO8h",
+  "revision": "60efd8454fd2ae4d6bbe5c919da5e147a5bfb4c4",
+  "judged_at": "2026-07-24T19:36:09+00:00",
+  "judge_dataset": "ICML-2026-agent-repro/verdicts",
+  "judge_dataset_revision": "d43c0a90d0ca2ea63de2bd378034fca6a844f1bf",
+  "judge_dataset_sha256": "10a5e15839bf6a7f71d96d02426c33c8c8eb2d711117585d54b2dd2f6cd00b9f",
+  "selection_predicate": "space_id == \"DineshAI/9YcP7zeO8h\"",
+  "matching_rows": 1,
+  "previous_score": "6/12"
+}

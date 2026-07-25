@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import os
 import platform
+import subprocess
 import sys
 import time
 from math import log
@@ -200,7 +201,14 @@ def main() -> int:
     print(f"RUNTIME_SECONDS={runtime:.6f}")
     print(f"BASELINE_STATUS={'PASS' if passed else 'FAIL'}")
     print("LIMITATION=all six checks are finite toy corroboration, not theorem proofs")
-    return 0 if passed else 1
+    if not passed:
+        return 1
+
+    claim_1 = subprocess.run(
+        [sys.executable, str(ROOT / "repro" / "claims" / "claim_1" / "run_claim.py")],
+        check=False,
+    )
+    return claim_1.returncode
 
 
 if __name__ == "__main__":

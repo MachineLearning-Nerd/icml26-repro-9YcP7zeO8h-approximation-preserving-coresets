@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.17316v1",
+  "authors": [
+    "Milind Prabhu",
+    "Chris Schwiegelshohn",
+    "Sudarshan Shyam"
+  ],
+  "retrieval_date": "2026-07-25",
+  "retrieval_user_agent": "OpenResearch-Reproduction/1.0 (paper audit; contact via repository)",
+  "sources": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2606.17316",
+      "sha256": "2d2852b8480dc68705a8fdc04544bbb98ed98e656547a219c35be25db32688eb",
+      "bytes": 562229
+    },
+    {
+      "url": "https://export.arxiv.org/pdf/2606.17316",
+      "sha256": "dff7661e8f323d8e983d0a66ba00ac2dc5e4f323a9f3e49e57481e2cd3229c56",
+      "bytes": 795091
+    }
+  ],
+  "anchors": {
+    "claim_1": "S1.Thmtheorem1",
+    "claim_2": "S1.Thmtheorem2",
+    "claim_3": "S1.Thmtheorem3",
+    "claim_4": "S2.Thmtheorem2",
+    "claim_5": "S2.Thmtheorem3",
+    "claim_6": "S4.Thmtheorem6"
+  },
+  "official_code_url": "https://anonymous.4open.science/r/icml2026-5272",
+  "official_code_retrieval": {
+    "date": "2026-07-25",
+    "status": "HTTP 401",
+    "usable_as_evidence": false
+  }
+}
