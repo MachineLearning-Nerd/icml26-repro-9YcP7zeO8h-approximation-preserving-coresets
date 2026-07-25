@@ -1,0 +1,6 @@
+Control: erase the distinguishing weight and decode both inputs as code 1.
+Second-input full cost: 9/1.
+Second-input optimum: 3/1.
+Second-input ratio: 3/1.
+Observed counterexample verifier exit: 1 (nonzero, as required).
+CLAIM_6_COUNTEREXAMPLE=REJECTED

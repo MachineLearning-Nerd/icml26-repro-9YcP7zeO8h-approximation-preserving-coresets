@@ -1,0 +1,2 @@
+{"checker": "independent metric, cost, decoder, and quantifier audit", "metric_valid": true, "passed": true, "rows_checked": 2, "symbolic_extension_checked": true}
+CLAIM_6_INDEPENDENT_CHECKER=PASS

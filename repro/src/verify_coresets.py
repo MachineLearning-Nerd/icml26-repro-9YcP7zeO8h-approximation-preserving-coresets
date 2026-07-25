@@ -216,6 +216,12 @@ def main() -> int:
     )
     if claim_4.returncode != 0:
         return claim_4.returncode
+    claim_5 = subprocess.run(
+        [sys.executable, str(ROOT / "repro" / "claims" / "claim_5" / "run_claim.py")],
+        check=False,
+    )
+    if claim_5.returncode != 0:
+        return claim_5.returncode
     claim_6 = subprocess.run(
         [sys.executable, str(ROOT / "repro" / "claims" / "claim_6" / "run_claim.py")],
         check=False,

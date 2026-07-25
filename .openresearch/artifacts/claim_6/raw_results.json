@@ -1,0 +1,45 @@
+{
+  "actual_host_logical_cores": 8,
+  "backend": "local",
+  "beta": "1/1",
+  "checker_exit": 0,
+  "coreset_size": 1,
+  "estimated_cores": 1,
+  "fixed_command": "uv run --frozen python repro/src/verify_coresets.py",
+  "git_sha": "e831a86cef4348b80ce6dc5e45961198800b22e4",
+  "job_duration_seconds": 10,
+  "metric_points": 7,
+  "negative_control": {
+    "full_cost": "9/1",
+    "full_optimum": "3/1",
+    "ratio": "3/1",
+    "verifier_exit": 1,
+    "weights_erased": true
+  },
+  "numerical_threads": 1,
+  "rows": [
+    {
+      "coreset_weight": 1,
+      "full_cost": "3/1",
+      "full_optimum": "3/1",
+      "input": ["p0", "p1", "p2"],
+      "lifted_center": "c_012",
+      "ratio": "1/1",
+      "retained_support": ["p0"]
+    },
+    {
+      "coreset_weight": 2,
+      "full_cost": "3/1",
+      "full_optimum": "3/1",
+      "input": ["p0", "p3", "p4"],
+      "lifted_center": "c_034",
+      "ratio": "1/1",
+      "retained_support": ["p0"]
+    }
+  ],
+  "run_id": "bcced51d-75b7-40b1-a78d-a3c4cdb33beb",
+  "runtime_seconds": 6.805413,
+  "status": "FALSIFIED",
+  "triangle_inequalities_checked": 343,
+  "verifier_exit": 0
+}

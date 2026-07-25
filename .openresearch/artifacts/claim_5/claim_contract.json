@@ -1,0 +1,25 @@
+{
+  "claim_id": 5,
+  "source": {
+    "paper": "arXiv:2606.17316v1",
+    "anchor": "S2.Thmtheorem3",
+    "kind": "corollary"
+  },
+  "statement": "Sensitivity sampling yields a strong coreset for k-means in finite n-point metrics of size O(k epsilon^-2(log n+log delta^-1)) with probability 1-delta.",
+  "quantifiers": [
+    "every finite n-point metric",
+    "1<=k<=n",
+    "epsilon,delta in (0,1)",
+    "every k-center subset of X"
+  ],
+  "acceptance": [
+    "prove the complete query family has N=binom(n,k)<=n^k",
+    "derive the claimed sample-size expression symbolically",
+    "show integer rounding is absorbed for n>=2",
+    "handle n=1 separately",
+    "check the Appendix A probability and error proof DAG",
+    "independently check the cited matching lower bound and its conditions",
+    "reject a false binom(n,k)<=n^(k-1) control"
+  ],
+  "target_verdict": "VERIFIED"
+}

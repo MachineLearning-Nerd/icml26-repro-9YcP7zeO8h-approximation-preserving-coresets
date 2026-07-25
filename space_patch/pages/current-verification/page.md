@@ -73,6 +73,35 @@ numerical threads fixed to one.
 This does not challenge a corrected theorem with an additive sample floor,
 `log(2k/delta)`, or a bounded failure-probability domain.
 
+## Claim 6 — Theorem 4.6
+
+Status: **FALSIFIED** under Definition 1.1's stated weighted model.
+
+The lower-bound proof counts only retained supports, then concludes that two
+inputs have the same coreset. Definition 1.1 instead gives the lifting
+algorithm a weighted set and imposes no weight-bit restriction.
+
+Rank each nonempty input subset of a finite metric and store `rank(P)+1` as
+the positive integer weight on its least point. Every finite-α solution on
+this one-point coreset is the retained point, because its optimum is zero.
+A uniform decoder recovers `P` from the weight and returns a canonical exact
+optimum. This is a one-point 1-APC for every nonempty finite instance, contrary
+to an unbounded lower bound for β below four.
+
+The executable paper-style metric used two inputs with the same retained
+support `p0` and weights one and two. Both decoded solutions had full cost and
+optimum exactly three. All 343 triangle inequalities passed. Run
+`bcced51d-75b7-40b1-a78d-a3c4cdb33beb`, Git SHA
+`e831a86cef4348b80ce6dc5e45961198800b22e4`: verifier and independent checker
+exit 0. Erasing the weight made the second solution cost nine versus optimum
+three, ratio three, and the control exited 1. Runtime: 6.805413 seconds;
+one estimated core; local host exposed eight logical cores with numerical
+threads fixed to one.
+
+This does not challenge a repaired lower bound for unweighted supports,
+bounded-bit weights included in the counting argument, or a prescribed
+oblivious construction.
+
 Historical notice: the old “Verification run” page is preserved unchanged and
 is labeled here as **Historical rejected baseline**. It is superseded by the
 current verifier.
@@ -83,4 +112,5 @@ current verifier.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Current claim status | Yes | Yes | `evidence/claim_1/raw_results.json` | Yes | Yes | Yes | VERIFIED |
 | 4 | Current claim status | Yes | Yes | `evidence/claim_4/raw_results.json` | Yes | Yes | Yes | FALSIFIED |
-| 2, 3, 5, 6 | Not yet built | No | No | No | No | No | No | BLOCKED |
+| 6 | Current claim status | Yes | Yes | `evidence/claim_6/raw_results.json` | Yes | Yes | Yes | FALSIFIED |
+| 2, 3, 5 | Not yet built | No | No | No | No | No | No | BLOCKED |
