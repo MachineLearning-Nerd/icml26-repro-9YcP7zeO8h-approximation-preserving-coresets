@@ -43,6 +43,36 @@ uv run --frozen python repro/src/verify_coresets.py
 
 Environment: CPython 3.12.11 and NumPy 2.3.2 from the committed `uv.lock`.
 
+## Claim 4 — Theorem 2.2
+
+Status: **FALSIFIED** for the theorem exactly as quantified.
+
+The theorem says that for one absolute `C>0`, every
+`epsilon,delta in (0,1)` is covered by
+`m=C epsilon^-2(k log(k/delta)+log N)`. It contains no additive sample floor
+or restriction keeping `delta` away from one.
+
+Use the two-point line `P=X={0,1}`, `k=N=1`, the optimal approximate solution
+`A={0}`, query family `{{0}}`, and `epsilon=1/4`. Algorithm 1 gives exact
+sampling probabilities `mu(0)=1/4`, `mu(1)=3/4`. With one sample, the two
+possible relative errors are exactly `1` and `1/3`; both exceed `1/4`, so the
+success probability is exactly zero.
+
+For every proposed `C>0`, select
+`delta_C=exp(-epsilon^2/(2C))`. Then `0<delta_C<1` and the theorem's real
+sample expression is exactly `1/2`; even the theorem-favorable ceiling gives
+`m=1`. The required success probability is `1-delta_C>0`, contradicting the
+exhaustive zero.
+
+Run `5a520eba-7553-472a-bc02-2c4ea6376e22`, Git SHA
+`1f7395e8958a99f5ae9d3f383a42bd803131a13e`: verifier exit 0, independent
+checker exit 0, and the `epsilon=1/2` control exit 1. Runtime: 6.193536
+seconds; one estimated core; local host exposed eight logical cores with
+numerical threads fixed to one.
+
+This does not challenge a corrected theorem with an additive sample floor,
+`log(2k/delta)`, or a bounded failure-probability domain.
+
 Historical notice: the old “Verification run” page is preserved unchanged and
 is labeled here as **Historical rejected baseline**. It is superseded by the
 current verifier.
@@ -52,4 +82,5 @@ current verifier.
 | Claim | Canonical page | Code visible | Data inline | Raw link | Checker | Control | Exact claim tested | Reviewer verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Current claim status | Yes | Yes | `evidence/claim_1/raw_results.json` | Yes | Yes | Yes | VERIFIED |
-| 2–6 | Not yet built | No | No | No | No | No | No | BLOCKED |
+| 4 | Current claim status | Yes | Yes | `evidence/claim_4/raw_results.json` | Yes | Yes | Yes | FALSIFIED |
+| 2, 3, 5, 6 | Not yet built | No | No | No | No | No | No | BLOCKED |

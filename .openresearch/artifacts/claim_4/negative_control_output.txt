@@ -1,0 +1,4 @@
+Control: use epsilon=1/2 on the same exact two-point instance.
+Observed preservation probability: 3/4.
+Observed counterexample verifier exit: 1 (nonzero, as required).
+CLAIM_4_COUNTEREXAMPLE=REJECTED

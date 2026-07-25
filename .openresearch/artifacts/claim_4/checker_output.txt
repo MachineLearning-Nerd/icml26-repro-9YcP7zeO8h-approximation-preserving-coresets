@@ -1,0 +1,2 @@
+{"checker": "independent exhaustive outcome enumeration", "mu_sum": "1", "passed": true, "success_probability": "0", "symbolic_constant_family_checked": true}
+CLAIM_4_INDEPENDENT_CHECKER=PASS

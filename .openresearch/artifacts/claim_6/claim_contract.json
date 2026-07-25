@@ -1,0 +1,30 @@
+{
+  "claim_id": 6,
+  "source": {
+    "paper": "arXiv:2606.17316v1",
+    "definition_anchor": "S1.Thmtheorem1",
+    "theorem_anchor": "S4.Thmtheorem6",
+    "kind": "theorem"
+  },
+  "statement": "There exists an N-point metric and P subset X such that every beta-APC for P with beta<4 has size Omega(log N/log log N).",
+  "definition_model": [
+    "an APC is explicitly a weighted set",
+    "the lifting algorithm receives Omega including its weights and the coreset solution",
+    "no weight precision, bit complexity, or support-only restriction is stated"
+  ],
+  "counterexample": {
+    "scope": "every nonempty subset P of every finite metric X",
+    "coreset": "one retained point with positive integer weight rank_X(P)+1",
+    "uniform_lifting": "decode P from the weight and return a canonical exact optimum",
+    "beta": 1,
+    "size": 1
+  },
+  "acceptance": [
+    "verify the finite paper-style metric exhaustively",
+    "verify two inputs share the same support but remain distinguishable by weights",
+    "verify the decoded output is exactly optimal on both inputs",
+    "independently rederive all distances and costs",
+    "erase the distinguishing weight and require the second input to fail"
+  ],
+  "target_verdict": "FALSIFIED"
+}
