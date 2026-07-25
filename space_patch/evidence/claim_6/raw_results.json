@@ -12,5 +12,6 @@
   "negative_control_exit": 1,
   "negative_control_ratio": "3/1",
   "runtime_seconds": 6.805413,
-  "status": "FALSIFIED"
+  "assumption_violation": "Section 4.2 restricts summaries to retained input points",
+  "status": "HISTORICAL_REJECTED_INTERPRETATION"
 }

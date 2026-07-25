@@ -86,7 +86,8 @@ def build(use_false_control: bool) -> tuple[bool, dict[str, object]]:
             "binom(n,k)<=n^(k-1)" if use_false_control else "binom(n,k)<=n^k"
         ),
         "exhaustive_diagnostic_pairs": pairs,
-        "exhaustive_diagnostic_failures": failures,
+        "exhaustive_diagnostic_failure_count": len(failures),
+        "exhaustive_diagnostic_failures": failures[:10],
         "coefficient_steps": coefficient_steps,
         "theorem_budget_bound": (
             "k log(k/delta)+log N <= 2k(log n+log delta^-1)"

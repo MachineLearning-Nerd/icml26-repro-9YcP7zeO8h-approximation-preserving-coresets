@@ -1,0 +1,2 @@
+{"cardinality_ok": true, "checker": "independent cardinality and proof-DAG reconstruction", "integer_pairs_checked": 32895, "lower_bound_source_ok": true, "passed": true, "probability_assembly_ok": true}
+CLAIM_5_INDEPENDENT_CHECKER=PASS

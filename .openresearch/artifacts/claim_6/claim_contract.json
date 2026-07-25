@@ -26,5 +26,6 @@
     "independently rederive all distances and costs",
     "erase the distinguishing weight and require the second input to fail"
   ],
-  "target_verdict": "FALSIFIED"
+  "target_verdict": "HISTORICAL_REJECTED_INTERPRETATION",
+  "rejection_reason": "Section 4.2 restricts the lower-bound summary to retained input points"
 }

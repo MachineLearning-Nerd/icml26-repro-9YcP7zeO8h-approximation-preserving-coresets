@@ -1,0 +1,5 @@
+Control: replace the valid universal bound binom(n,k)<=n^k with
+binom(n,k)<=n^(k-1).
+First failure: n=2, k=1, because 2>1.
+Observed derivation exit: 1 (nonzero, as required).
+CLAIM_5_DERIVATION=FAIL

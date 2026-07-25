@@ -1,0 +1,25 @@
+{
+  "claim_id": 3,
+  "source": {
+    "paper": "arXiv:2606.17316v1",
+    "headline_anchor": "S1.Thmtheorem3",
+    "full_anchor": "S4.Thmtheorem1",
+    "algorithm": "Algorithms 4 and 5"
+  },
+  "statement": "For every finite metric and input P, iterative sensitivity downsampling constructs a (4+epsilon)-APC of size tilde-O(k epsilon^-2) with constant probability.",
+  "quantifiers": [
+    "every finite metric (X,d)",
+    "every P subset X",
+    "1<=k<=|P|",
+    "epsilon in (0,1)"
+  ],
+  "acceptance": [
+    "reconstruct Algorithm 4's size and probability proof obligations",
+    "prove the nearest-support lifting factor four",
+    "reconstruct the complete APC inequality chain",
+    "select internal eta exactly so the final factor equals 4+epsilon",
+    "independently check the symbolic chain and size algebra",
+    "reject factor three on a valid star metric"
+  ],
+  "target_verdict": "VERIFIED"
+}

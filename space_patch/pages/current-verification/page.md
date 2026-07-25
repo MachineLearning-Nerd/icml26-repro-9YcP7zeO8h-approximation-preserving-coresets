@@ -73,9 +73,37 @@ numerical threads fixed to one.
 This does not challenge a corrected theorem with an additive sample floor,
 `log(2k/delta)`, or a bounded failure-probability domain.
 
-## Claim 6 — Theorem 4.6
+## Claim 5 — Corollary 2.3
 
-Status: **FALSIFIED** under Definition 1.1's stated weighted model.
+Status: **VERIFIED**, confidence: **MEDIUM**.
+
+For the complete family of finite-metric `k`-center sets,
+`N=binom(n,k)<=n^k` by the universal injection from sorted subsets to ordered
+tuples. Therefore
+
+`k log(k/delta)+log N <= 2k(log n+log delta^-1)`.
+
+For `n>=2`, the `log n` term is bounded below by `log 2`, so the integer
+ceiling and additive sample floor are absorbed into the absolute big-O
+constant. The `n=1,k=1` case has one zero-cost query and admits the empty
+strong coreset. Appendix A's far/close events contribute `delta/2` failure and
+`epsilon/2` error each, giving the stated total by union and triangle bounds.
+
+Run `c5ddd8d7-6322-4bc5-960c-f2eb85112b8d`, Git SHA
+`cc3d3342676acf46134e97011d0dd494a915bf30`: derivation and independent
+checker exit 0; the checker ran 32,895 exact integer diagnostics. Replacing
+`n^k` by the false `n^(k-1)` bound failed first at `n=2,k=1` and exited 1.
+Runtime: 11.115185 seconds; one estimated core; local host exposed eight
+logical cores with numerical threads fixed to one.
+
+The cited lower bound is Theorem 1 of arXiv `2202.12793v1`,
+`Omega(k epsilon^-2 log n)`, under its explicit asymptotic parameter
+conditions. Confidence is MEDIUM because the certificate does not formalize
+every internal Bernstein inequality of Appendix Lemmas A.5/A.6.
+
+## Claim 6 — Historical rejected interpretation
+
+Status: **BLOCKED** pending a support-only proof audit.
 
 The lower-bound proof counts only retained supports, then concludes that two
 inputs have the same coreset. Definition 1.1 instead gives the lifting
@@ -88,6 +116,11 @@ A uniform decoder recovers `P` from the weight and returns a canonical exact
 optimum. This is a one-point 1-APC for every nonempty finite instance, contrary
 to an unbounded lower bound for β below four.
 
+This is not a valid falsification in context. Section 4.2 explicitly restricts
+the lower-bound summary to retained input points, so the informative weight
+violates the local model. The run below is preserved only as a rejected
+interpretation and model-ambiguity diagnostic.
+
 The executable paper-style metric used two inputs with the same retained
 support `p0` and weights one and two. Both decoded solutions had full cost and
 optimum exactly three. All 343 triangle inequalities passed. Run
@@ -97,10 +130,6 @@ exit 0. Erasing the weight made the second solution cost nine versus optimum
 three, ratio three, and the control exited 1. Runtime: 6.805413 seconds;
 one estimated core; local host exposed eight logical cores with numerical
 threads fixed to one.
-
-This does not challenge a repaired lower bound for unweighted supports,
-bounded-bit weights included in the counting argument, or a prescribed
-oblivious construction.
 
 Historical notice: the old “Verification run” page is preserved unchanged and
 is labeled here as **Historical rejected baseline**. It is superseded by the
@@ -112,5 +141,6 @@ current verifier.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Current claim status | Yes | Yes | `evidence/claim_1/raw_results.json` | Yes | Yes | Yes | VERIFIED |
 | 4 | Current claim status | Yes | Yes | `evidence/claim_4/raw_results.json` | Yes | Yes | Yes | FALSIFIED |
-| 6 | Current claim status | Yes | Yes | `evidence/claim_6/raw_results.json` | Yes | Yes | Yes | FALSIFIED |
-| 2, 3, 5 | Not yet built | No | No | No | No | No | No | BLOCKED |
+| 5 | Current claim status | Yes | Yes | `evidence/claim_5/raw_results.json` | Yes | Yes | Yes | VERIFIED |
+| 6 | Historical rejected interpretation | Yes | Yes | `evidence/claim_6/raw_results.json` | Yes | Yes | No—violates support-only scope | BLOCKED |
+| 2, 3 | Not yet built | No | No | No | No | No | No | BLOCKED |

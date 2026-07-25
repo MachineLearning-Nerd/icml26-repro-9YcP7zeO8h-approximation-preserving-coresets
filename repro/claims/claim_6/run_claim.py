@@ -64,7 +64,14 @@ def main() -> int:
                 sort_keys=True,
             )
         )
-        print(f"CLAIM_6_STATUS={'FALSIFIED' if passed else 'BLOCKED'}")
+        print(
+            "CLAIM_6_HISTORICAL_REJECTED_INTERPRETATION="
+            + ("PASS" if passed else "FAIL")
+        )
+        print(
+            "LIMITATION=Section 4.2 restricts the lower bound to retained "
+            "input points, so weight encoding is assumption-violating"
+        )
         return 0 if passed else 1
 
 

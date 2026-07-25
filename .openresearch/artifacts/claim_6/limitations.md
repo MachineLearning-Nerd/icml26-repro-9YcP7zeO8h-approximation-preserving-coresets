@@ -1,10 +1,9 @@
 # Limitations and interpretation
 
-- This falsifies Theorem 4.6 under the weighted APC model actually stated in
-  Definition 1.1.
-- It does not challenge a repaired lower bound restricted to unweighted
-  subsets, bounded-bit weights whose possibilities are included in the
-  counting argument, or a prescribed oblivious coreset construction.
+- This route is rejected because Section 4.2 restricts the lower bound to
+  retained input points. It does not falsify Theorem 4.6 in context.
+- It demonstrates a real ambiguity between weighted Definition 1.1 and the
+  support-only lower-bound section, but ambiguity is not falsification.
 - The small executable metric is a complete witness to the information
   channel. The unbounded-size contradiction is symbolic: the same injective
   integer-weight construction applies to every nonempty subset of every

@@ -39,7 +39,8 @@
   ],
   "run_id": "bcced51d-75b7-40b1-a78d-a3c4cdb33beb",
   "runtime_seconds": 6.805413,
-  "status": "FALSIFIED",
+  "assumption_violation": "Section 4.2 restricts summaries to retained input points",
+  "status": "HISTORICAL_REJECTED_INTERPRETATION",
   "triangle_inequalities_checked": 343,
   "verifier_exit": 0
 }
