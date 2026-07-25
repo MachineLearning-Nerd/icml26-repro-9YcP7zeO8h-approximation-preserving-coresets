@@ -1,0 +1,4 @@
+CLAIM_6_SUPPORT_INDEPENDENT_CHECKER=PASS
+beta_cases_checked=6240
+all_outputs_checked=25
+symbolic_counting_ok=true

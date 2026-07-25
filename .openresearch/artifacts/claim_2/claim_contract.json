@@ -1,0 +1,27 @@
+{
+  "claim_id": 2,
+  "source": {
+    "paper": "arXiv:2606.17316v1",
+    "headline_anchor": "S1.Thmtheorem2",
+    "full_anchor": "S3.Thmtheorem1",
+    "algorithm_anchors": ["Algorithm 2", "Algorithm 3"]
+  },
+  "statement": "For Euclidean k-means, a randomized algorithm constructs a (1+epsilon)-APC of size Otilde(k epsilon^-3), with a polynomial-time randomized lifting procedure.",
+  "quantifiers": [
+    "every finite P subset R^d",
+    "1<=k<=|P|",
+    "epsilon in (0,1/2), with larger epsilon obtained by a smaller internal target",
+    "constant probability over construction",
+    "for any alpha-approximate solution supplied after construction",
+    "constant probability over independent lifting randomness"
+  ],
+  "acceptance": [
+    "reconstruct both named sensitivity-sampling passes",
+    "derive the complete witness-family cardinality",
+    "prove the weighted subset-mean lifting probability",
+    "prove the exact target factor after internal rescaling",
+    "make all integer rounding explicit",
+    "reject a one-fewer-repetition control"
+  ],
+  "target_verdict": "VERIFIED"
+}

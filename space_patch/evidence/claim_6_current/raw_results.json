@@ -1,0 +1,13 @@
+{
+  "run_id": "239a23fe-7e6e-4a1c-8cd1-2257e0df7e20",
+  "git_sha": "010147e687b906efcc794a8f3252dc0369491c02",
+  "status": "VERIFIED",
+  "confidence": "MEDIUM",
+  "beta": "7/2",
+  "minimax_worst_ratio": "11/3",
+  "all_outputs_checked": 25,
+  "triangle_inequalities_checked": 15625,
+  "independent_beta_cases_checked": 6240,
+  "negative_control_exit": 1,
+  "negative_control_minimax_ratio": "5/2"
+}
