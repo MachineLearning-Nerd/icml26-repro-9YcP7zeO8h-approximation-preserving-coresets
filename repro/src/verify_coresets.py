@@ -208,7 +208,13 @@ def main() -> int:
         [sys.executable, str(ROOT / "repro" / "claims" / "claim_1" / "run_claim.py")],
         check=False,
     )
-    return claim_1.returncode
+    if claim_1.returncode != 0:
+        return claim_1.returncode
+    claim_4 = subprocess.run(
+        [sys.executable, str(ROOT / "repro" / "claims" / "claim_4" / "run_claim.py")],
+        check=False,
+    )
+    return claim_4.returncode
 
 
 if __name__ == "__main__":

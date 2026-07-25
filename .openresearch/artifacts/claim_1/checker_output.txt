@@ -1,0 +1,2 @@
+{"checker": "independent exact-rational recomputation", "passed": true, "rows_checked": 6}
+CLAIM_1_INDEPENDENT_CHECKER=PASS

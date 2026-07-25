@@ -1,0 +1,36 @@
+{
+  "claim_id": 4,
+  "source": {
+    "paper": "arXiv:2606.17316v1",
+    "anchor": "S2.Thmtheorem2",
+    "kind": "theorem"
+  },
+  "statement": "Let Omega be a size-m coreset obtained by sensitivity sampling and let S be a finite family of N k-center sets. For any epsilon,delta in (0,1), if m=C epsilon^-2 (k log(k/delta)+log N) for an absolute C>0, all costs are preserved within 1+-epsilon with probability at least 1-delta.",
+  "quantifiers": [
+    "there exists one absolute constant C>0",
+    "for every finite metric instance accepted by Algorithm 1",
+    "for every finite solution family of size N",
+    "for every epsilon,delta in (0,1)"
+  ],
+  "counterexample_family": {
+    "metric": "two-point line X=P={0,1}",
+    "k": 1,
+    "solution_family": "{center 0}",
+    "N": 1,
+    "epsilon": "1/4",
+    "approximate_solution_A": "{0}, which is optimal",
+    "for_each_C": "delta_C = exp(-epsilon^2/(2C))",
+    "rounding": "ceil the real sample expression, the most charitable standard interpretation",
+    "resulting_m": 1
+  },
+  "acceptance": [
+    "Algorithm 1 probabilities are recomputed exactly",
+    "all possible m=1 samples are exhaustively enumerated",
+    "every outcome violates 1+-epsilon preservation",
+    "success probability is exactly zero",
+    "delta_C is strictly between 0 and 1, so 1-delta_C is strictly positive",
+    "the construction works for every proposed C>0",
+    "an epsilon=1/2 control is rejected as a counterexample"
+  ],
+  "target_verdict": "FALSIFIED"
+}

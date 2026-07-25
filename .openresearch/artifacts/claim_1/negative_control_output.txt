@@ -1,0 +1,5 @@
+Control: rerun the exact verifier with beta=99/100 instead of beta=1.
+Observed verifier exit: 1 (nonzero, as required).
+All six rows failed because each exact full cost exceeded 99/100 of its
+minimal-alpha bound.
+CLAIM_1_VERIFIER=FAIL
