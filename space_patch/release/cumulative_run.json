@@ -1,0 +1,20 @@
+{
+  "backend": "local",
+  "claim_statuses": {
+    "1": "VERIFIED",
+    "2": "VERIFIED",
+    "3": "VERIFIED",
+    "4": "FALSIFIED",
+    "5": "VERIFIED",
+    "6": "VERIFIED"
+  },
+  "cpu_estimate_cores": 1,
+  "cpu_host_logical": 8,
+  "cpu_numerical_threads": 1,
+  "git_sha": "bef3d762a11de4cf0781cd48ff237a61453fcaff",
+  "historical_claim_6_route": "HISTORICAL_REJECTED_INTERPRETATION",
+  "job_duration_seconds": 30,
+  "release_surface": "PASS",
+  "run_id": "ca37e341-4963-45e5-9f10-c432649406f2",
+  "runtime_seconds": 18.159382
+}

@@ -38,6 +38,10 @@ historical toy baseline retains its committed deterministic seeds.
 Visible source:
 [cumulative verifier](/repro/src/verify_coresets.py),
 [locked project](/pyproject.toml), and [exact lockfile](/uv.lock).
+Release provenance:
+[forecast and gates](/release/release_report.md),
+[cumulative run](/release/cumulative_run.json), and
+[command record](/release/command_log.md).
 
 ## Visibility matrix
 
