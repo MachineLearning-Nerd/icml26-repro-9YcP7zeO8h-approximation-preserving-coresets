@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400">
+  <rect width="960" height="400" rx="24" fill="#eff6ff"/>
+  <text x="48" y="55" fill="#172554" font-family="sans-serif" font-size="27" font-weight="700">Internal accuracy closes both APC transfer chains</text>
+  <rect x="55" y="95" width="395" height="220" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="252" y="135" text-anchor="middle" fill="#1e3a8a" font-family="sans-serif" font-size="23" font-weight="700">Euclidean</text>
+  <text x="252" y="177" text-anchor="middle" fill="#1e40af" font-family="monospace" font-size="21">η = ε / 5</text>
+  <text x="252" y="222" text-anchor="middle" fill="#172554" font-family="monospace" font-size="20">(1+η)² / (1−η)</text>
+  <text x="252" y="258" text-anchor="middle" fill="#166534" font-family="sans-serif" font-size="21" font-weight="700">≤ 1 + ε</text>
+  <text x="252" y="293" text-anchor="middle" fill="#475569" font-family="sans-serif" font-size="15">4,096 independent rational checks</text>
+  <rect x="510" y="95" width="395" height="220" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="707" y="135" text-anchor="middle" fill="#4c1d95" font-family="sans-serif" font-size="23" font-weight="700">Arbitrary metric</text>
+  <text x="707" y="177" text-anchor="middle" fill="#6d28d9" font-family="monospace" font-size="21">η = ε / (8+ε)</text>
+  <text x="707" y="222" text-anchor="middle" fill="#2e1065" font-family="monospace" font-size="20">4(1+η) / (1−η)</text>
+  <text x="707" y="258" text-anchor="middle" fill="#166534" font-family="sans-serif" font-size="21" font-weight="700">= 4 + ε</text>
+  <text x="707" y="293" text-anchor="middle" fill="#475569" font-family="sans-serif" font-size="15">8,128 independent rational checks</text>
+  <text x="480" y="360" text-anchor="middle" fill="#334155" font-family="sans-serif" font-size="17">Controls fail after removing one repetition or replacing factor 4 by 3.</text>
+</svg>

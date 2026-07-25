@@ -1,0 +1,5 @@
+CLAIM_2_INDEPENDENT_CHECKER=PASS
+factor_cases_checked=4096
+probability_k_cases_checked=4096
+witness_count_ok=true
+subset_mean_ok=true

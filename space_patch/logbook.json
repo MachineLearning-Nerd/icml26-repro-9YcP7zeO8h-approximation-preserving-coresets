@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "title": "Repro - Approximation Preserving Coresets",
+  "emoji": "🎯",
+  "space_id": "DineshAI/9YcP7zeO8h",
+  "paper": "https://arxiv.org/abs/2606.17316",
+  "tags": [
+    "icml2026-repro",
+    "paper-9YcP7zeO8h"
+  ],
+  "updated_at": "2026-07-25T00:00:00+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Repro - Approximation Preserving Coresets",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "current-verification",
+        "title": "Current verification",
+        "file": "pages/current-verification/page.md",
+        "children": [
+          {
+            "slug": "claim-1",
+            "title": "Claim 1 — APC definition",
+            "file": "pages/current-verification/claim-1/page.md",
+            "children": []
+          },
+          {
+            "slug": "claim-2",
+            "title": "Claim 2 — Euclidean APC",
+            "file": "pages/current-verification/claim-2/page.md",
+            "children": []
+          },
+          {
+            "slug": "claim-3",
+            "title": "Claim 3 — Metric APC",
+            "file": "pages/current-verification/claim-3/page.md",
+            "children": []
+          },
+          {
+            "slug": "claim-4",
+            "title": "Claim 4 — Concentration",
+            "file": "pages/current-verification/claim-4/page.md",
+            "children": []
+          },
+          {
+            "slug": "claim-5",
+            "title": "Claim 5 — Finite metrics",
+            "file": "pages/current-verification/claim-5/page.md",
+            "children": []
+          },
+          {
+            "slug": "claim-6",
+            "title": "Claim 6 — Lower bound",
+            "file": "pages/current-verification/claim-6/page.md",
+            "children": []
+          }
+        ]
+      },
+      {
+        "slug": "overview",
+        "title": "Historical overview",
+        "file": "pages/overview/page.md",
+        "children": []
+      },
+      {
+        "slug": "claims",
+        "title": "Historical claims",
+        "file": "pages/claims/page.md",
+        "children": []
+      },
+      {
+        "slug": "evidence",
+        "title": "Historical evidence",
+        "file": "pages/evidence/page.md",
+        "children": []
+      },
+      {
+        "slug": "verification-run",
+        "title": "Historical rejected baseline",
+        "file": "pages/verification-run/page.md",
+        "children": []
+      },
+      {
+        "slug": "conclusion",
+        "title": "Historical conclusion",
+        "file": "pages/conclusion/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 1550,
+  "revision": "current-proof-certificate-campaign"
+}

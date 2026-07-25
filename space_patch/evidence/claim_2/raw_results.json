@@ -1,0 +1,12 @@
+{
+  "run_id": "fa50e8ce-067b-4fcf-913c-70db555791c1",
+  "git_sha": "9c772cc75efab8fc52547b16dcb0d796131c5132",
+  "status": "VERIFIED",
+  "confidence": "MEDIUM",
+  "factor_cases_checked": 4096,
+  "probability_k_cases_checked": 4096,
+  "internal_accuracy": "eta=epsilon/5",
+  "proof_factor": "(1+eta)^2/(1-eta)<=1+epsilon",
+  "negative_control_exit": 1,
+  "job_duration_seconds": 35
+}

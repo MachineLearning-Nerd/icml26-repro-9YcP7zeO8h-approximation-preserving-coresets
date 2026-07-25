@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360">
+  <rect width="960" height="360" rx="24" fill="#0b1220"/>
+  <text x="48" y="58" fill="#f8fafc" font-family="sans-serif" font-size="28" font-weight="700">Exact audit outcome</text>
+  <text x="48" y="91" fill="#94a3b8" font-family="sans-serif" font-size="16">Five proof certificates verified; one quantified theorem falsified</text>
+  <g font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <rect x="48" y="130" width="128" height="116" rx="14" fill="#166534"/><text x="112" y="181" fill="white">Claim 1</text><text x="112" y="215" fill="#bbf7d0">VERIFIED</text>
+    <rect x="192" y="130" width="128" height="116" rx="14" fill="#166534"/><text x="256" y="181" fill="white">Claim 2</text><text x="256" y="215" fill="#bbf7d0">VERIFIED</text>
+    <rect x="336" y="130" width="128" height="116" rx="14" fill="#166534"/><text x="400" y="181" fill="white">Claim 3</text><text x="400" y="215" fill="#bbf7d0">VERIFIED</text>
+    <rect x="480" y="130" width="128" height="116" rx="14" fill="#9f1239"/><text x="544" y="181" fill="white">Claim 4</text><text x="544" y="215" fill="#fecdd3">FALSIFIED</text>
+    <rect x="624" y="130" width="128" height="116" rx="14" fill="#166534"/><text x="688" y="181" fill="white">Claim 5</text><text x="688" y="215" fill="#bbf7d0">VERIFIED</text>
+    <rect x="768" y="130" width="128" height="116" rx="14" fill="#166534"/><text x="832" y="181" fill="white">Claim 6</text><text x="832" y="215" fill="#bbf7d0">VERIFIED</text>
+  </g>
+  <text x="48" y="305" fill="#cbd5e1" font-family="sans-serif" font-size="17">Previous live judge: 6/12 toy credit. Current outcomes are forecasts pending evaluation.</text>
+</svg>

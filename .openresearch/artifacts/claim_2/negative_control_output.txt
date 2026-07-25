@@ -1,0 +1,4 @@
+CLAIM_2_DERIVATION=FAIL
+negative_control_exit=1
+control=one-fewer-repetition
+lifting_probability_ok=false

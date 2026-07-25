@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410">
+  <rect width="960" height="410" rx="24" fill="#f0fdf4"/>
+  <text x="48" y="55" fill="#052e16" font-family="sans-serif" font-size="27" font-weight="700">Support collision: complete minimax witness at β = 7/2</text>
+  <line x1="110" y1="315" x2="875" y2="315" stroke="#166534" stroke-width="2"/>
+  <line x1="110" y1="105" x2="110" y2="315" stroke="#166534" stroke-width="2"/>
+  <line x1="110" y1="223" x2="875" y2="223" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="120" y="214" fill="#991b1b" font-family="sans-serif" font-size="16">β = 3.5</text>
+  <rect x="215" y="189" width="190" height="126" fill="#15803d"/>
+  <rect x="555" y="105" width="190" height="210" fill="#7c3aed"/>
+  <text x="310" y="176" text-anchor="middle" fill="#14532d" font-family="sans-serif" font-size="20" font-weight="700">11/3 ≈ 3.667</text>
+  <text x="650" y="92" text-anchor="middle" fill="#4c1d95" font-family="sans-serif" font-size="20" font-weight="700">15/4 = 3.75</text>
+  <text x="310" y="348" text-anchor="middle" fill="#052e16" font-family="sans-serif" font-size="17">best data-point output</text>
+  <text x="650" y="348" text-anchor="middle" fill="#052e16" font-family="sans-serif" font-size="17">wrong packed center</text>
+  <text x="480" y="385" text-anchor="middle" fill="#166534" font-family="sans-serif" font-size="17">All 25 metric outputs exhausted; all exceed β on at least one input.</text>
+</svg>

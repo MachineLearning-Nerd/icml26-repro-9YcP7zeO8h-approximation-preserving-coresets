@@ -247,7 +247,13 @@ def main() -> int:
         ],
         check=False,
     )
-    return claim_6_current.returncode
+    if claim_6_current.returncode != 0:
+        return claim_6_current.returncode
+    release_surface = subprocess.run(
+        [sys.executable, str(ROOT / "repro" / "src" / "verify_release_surface.py")],
+        check=False,
+    )
+    return release_surface.returncode
 
 
 if __name__ == "__main__":

@@ -1,0 +1,20 @@
+{
+  "actual_host_logical_cores": 8,
+  "backend": "local",
+  "checker_exit": 0,
+  "confidence": "MEDIUM",
+  "estimated_cores": 1,
+  "factor_cases_checked": 4096,
+  "fixed_command": "uv run --frozen python repro/src/verify_coresets.py",
+  "git_sha": "9c772cc75efab8fc52547b16dcb0d796131c5132",
+  "internal_accuracy": "eta=epsilon/5",
+  "job_duration_seconds": 35,
+  "negative_control_exit": 1,
+  "numerical_threads": 1,
+  "probability_k_cases_checked": 4096,
+  "proof_factor": "(1+eta)^2/(1-eta)<=1+epsilon",
+  "run_id": "fa50e8ce-067b-4fcf-913c-70db555791c1",
+  "runtime_seconds": 23.534211,
+  "status": "VERIFIED",
+  "verifier_exit": 0
+}

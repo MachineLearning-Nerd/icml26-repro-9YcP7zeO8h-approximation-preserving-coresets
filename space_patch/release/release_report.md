@@ -1,0 +1,51 @@
+# Release report
+
+- Previous live judged score: `6/12`
+- Conservative projected score range after the proposed change: `8/12–12/12`
+- Best-supported possible new score: `12/12` **forecast, not a judge result**
+
+## Claim forecast
+
+| Claim | Current points | Possible points | Confidence | Evidence status | Basis and remaining risk |
+| --- | ---: | ---: | --- | --- | --- |
+| 1 | 1 | 2 | HIGH | VERIFIED | Exact semantics over a complete declared finite domain; evaluator may expect a broader interpretation of a definition |
+| 2 | 1 | 2 | MEDIUM | VERIFIED | Exact Algorithm 2/3 factor, family-size, and probability certificate; source lemmas are not proof-assistant formalized |
+| 3 | 1 | 2 | MEDIUM | VERIFIED | Exact Algorithm 4/5 factor and size certificate; concentration internals remain source-level |
+| 4 | 1 | 2 | HIGH | FALSIFIED | Counterexample satisfies every stated assumption and works for every absolute C; risk is an evaluator silently adding an unstated sample floor |
+| 5 | 1 | 2 | MEDIUM | VERIFIED | Universal cardinality derivation and appendix DAG; Bernstein details are not formalized |
+| 6 | 1 | 2 | MEDIUM | VERIFIED | Correct support-only model, calibrated counting proof, and exhaustive witness; packing tail is not formalized |
+
+Current total score: `6/12` (live judge, unchanged).
+
+Conservative projected total score range: `8/12–12/12`.
+
+Best-supported possible total score: `12/12` (forecast only).
+
+All six claims changed from TOY evidence: Claims 1, 2, 3, 5, and 6 are now
+VERIFIED; Claim 4 is FALSIFIED. No claim remains BLOCKED. The historical
+unrestricted-weight Claim 6 route remains preserved and explicitly rejected.
+
+## Publication action
+
+After every gate passes, stage exactly the text paths in
+`release/upload_allowlist.txt` and create one API commit on the existing Space
+`DineshAI/9YcP7zeO8h`; do not delete or upload any historical binary. Then
+verify the published hashes and evaluator traversal, mark the paper awaiting
+judge, and fast-forward the exact published text source to GitHub `main`.
+
+## Compute and lineage
+
+Eight local one-core experiment jobs used 130 seconds of recorded job time in
+total, including the preserved rejected interpretation. Hugging Face CPU
+runtime and cost were both zero because every formal task was confidently
+under five minutes and single-core. GPU runtime and cost were zero.
+
+Winning lineage:
+historical baseline → Claim 1 → Claim 4 → rejected Claim 6 interpretation →
+Claim 5 → Claim 3 → current Claim 6 → Claim 2 → cumulative release candidate.
+
+The fixed command on every experiment node is:
+
+```bash
+uv run --frozen python repro/src/verify_coresets.py
+```
