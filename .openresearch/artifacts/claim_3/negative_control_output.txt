@@ -1,0 +1,6 @@
+Control: replace Lemma 4.3's factor four by factor three.
+Valid star metric: five leaves at distance one from a hub and pairwise
+distance two.
+Hub cost: 5/1. Nearest-leaf lift cost: 16/1. Ratio: 16/5 > 3.
+Observed derivation exit: 1 (nonzero, as required).
+CLAIM_3_DERIVATION=FAIL

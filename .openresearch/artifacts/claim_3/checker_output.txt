@@ -1,0 +1,2 @@
+{"checker": "independent exact APC chain and size audit", "identity_ok": true, "passed": true, "proof_chain_ok": true, "rational_cases_checked": 8128, "size_ok": true, "star_control_metric_ok": true}
+CLAIM_3_INDEPENDENT_CHECKER=PASS

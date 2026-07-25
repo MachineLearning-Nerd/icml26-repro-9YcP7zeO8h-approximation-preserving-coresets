@@ -1,0 +1,25 @@
+{
+  "claim_id": 6,
+  "source": {
+    "paper": "arXiv:2606.17316v1",
+    "anchor": "S4.Thmtheorem6",
+    "model_anchor": "Section 4.2 opening paragraph",
+    "packing_lemma": "S4.Thmtheorem5"
+  },
+  "statement": "For every fixed beta<4, there is an N-point finite metric and input whose uniform support-only beta-APCs require Omega(log N/log log N) retained points.",
+  "quantifiers": [
+    "for every fixed 1<=beta<4",
+    "there exists a finite metric family calibrated to beta",
+    "every uniform lift receiving only retained support and the metric",
+    "all sufficiently large construction sizes"
+  ],
+  "acceptance": [
+    "calibrate tau=(4-beta)/6",
+    "prove cross-center and data-center barriers exceed beta",
+    "calibrate support-counting constant relative to packing constant",
+    "derive N and invert the asymptotics",
+    "exhaust every output in a complete finite support-collision witness",
+    "reject a loose-overlap control"
+  ],
+  "target_verdict": "VERIFIED"
+}
