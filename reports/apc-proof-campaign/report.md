@@ -108,8 +108,8 @@ all limitations remain visible in the Space candidate, and the prior live
 score remains `6/12` until the judge evaluates the new revision.
 
 Experiment lineage:
-[baseline](https://github.com/MachineLearning-Nerd/icml26-repro-9YcP7zeO8h-approximation-preserving-coresets/tree/orx/historical-judged-toy-baseline),
-[concentration counterexample](https://github.com/MachineLearning-Nerd/icml26-repro-9YcP7zeO8h-approximation-preserving-coresets/tree/orx/concentration-proof-obligations),
-[metric APC](https://github.com/MachineLearning-Nerd/icml26-repro-9YcP7zeO8h-approximation-preserving-coresets/tree/orx/arbitrary-metric-apc-proof-certificate),
-[support-only lower bound](https://github.com/MachineLearning-Nerd/icml26-repro-9YcP7zeO8h-approximation-preserving-coresets/tree/orx/support-only-lower-bound-proof-certificate),
-and [Euclidean APC](https://github.com/MachineLearning-Nerd/icml26-repro-9YcP7zeO8h-approximation-preserving-coresets/tree/orx/euclidean-apc-proof-certificate).
+[baseline](https://github.com/MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit/tree/baseline/historical-toy),
+[concentration counterexample](https://github.com/MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit/tree/audit/concentration-counterexample),
+[metric APC](https://github.com/MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit/tree/audit/metric-apc),
+[support-only lower bound](https://github.com/MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit/tree/audit/support-only-lower-bound),
+and [Euclidean APC](https://github.com/MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit/tree/audit/euclidean-apc).

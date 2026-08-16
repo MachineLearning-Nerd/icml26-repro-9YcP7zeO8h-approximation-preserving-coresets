@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this audit or its evidence packaging, please cite the repository and the original paper."
+type: software
+title: "ICML 2026 — Approximation Preserving Coresets: proof-certificate audit"
+version: "0.1.0"
+date-released: 2026-08-16
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit"
+url: "https://github.com/MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit"
+authors:
+  - name: "MachineLearning-Nerd"
+keywords:
+  - "approximation-preserving coresets"
+  - "k-means"
+  - "reproducibility"
+  - "proof audit"
+  - "ICML 2026"
+abstract: "An independent paper-first audit of six claims from Approximation Preserving Coresets, with exact proof obligations, finite witnesses, independent checkers, negative controls, and explicit reproduction limits."
+preferred-citation:
+  type: article
+  title: "Approximation Preserving Coresets"
+  authors:
+    - family-names: "Prabhu"
+      given-names: "Milind"
+    - family-names: "Schwiegelshohn"
+      given-names: "Chris"
+    - family-names: "Shyam"
+      given-names: "Sudarshan"
+  journal: "arXiv preprint arXiv:2606.17316"
+  year: 2026
+  doi: "10.48550/arXiv.2606.17316"
+  url: "https://arxiv.org/abs/2606.17316"

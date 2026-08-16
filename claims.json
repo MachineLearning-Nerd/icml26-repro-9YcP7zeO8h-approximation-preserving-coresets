@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "paper": {
+    "title": "Approximation Preserving Coresets",
+    "authors": [
+      "Milind Prabhu",
+      "Chris Schwiegelshohn",
+      "Sudarshan Shyam"
+    ],
+    "arxiv": "https://arxiv.org/abs/2606.17316",
+    "version": "v1",
+    "openreview": "https://openreview.net/forum?id=9YcP7zeO8h"
+  },
+  "repository": {
+    "owner": "MachineLearning-Nerd",
+    "final_name": "icml26-approximation-preserving-coresets-proof-audit",
+    "original_name": "icml26-repro-9YcP7zeO8h-approximation-preserving-coresets"
+  },
+  "overall": "MIXED_RESULTS",
+  "claims": [
+    {
+      "id": "C1",
+      "paper_reference": "Definition 1.1",
+      "status": "VERIFIED",
+      "confidence": "HIGH",
+      "scope": "Exact semantics on the complete declared finite domain",
+      "primary": "repro/claims/claim_1/verify.py",
+      "runner": "repro/claims/claim_1/run_claim.py",
+      "independent_checker": "repro/claims/claim_1/independent_check.py",
+      "negative_control": ".openresearch/artifacts/claim_1/negative_control_output.txt",
+      "evidence_dir": ".openresearch/artifacts/claim_1",
+      "historical_source_commit": "2028da341487725335bd36a8b700d487ed0be21f",
+      "run_id": "a3216eb1-bfc2-4b9d-94be-02a01ae623bc"
+    },
+    {
+      "id": "C2",
+      "paper_reference": "Theorem 1.2 / Theorem 3.1",
+      "status": "VERIFIED",
+      "confidence": "MEDIUM",
+      "scope": "Independent proof-certificate reconstruction of factor, count, and lifting obligations",
+      "primary": "repro/claims/claim_2/verify_derivation.py",
+      "runner": "repro/claims/claim_2/run_claim.py",
+      "independent_checker": "repro/claims/claim_2/independent_check.py",
+      "negative_control": ".openresearch/artifacts/claim_2/negative_control_output.txt",
+      "evidence_dir": ".openresearch/artifacts/claim_2",
+      "historical_source_commit": "9c772cccc78460e2299b1d1281ea870666698e19",
+      "run_id": "fa50e8ce-067b-4fcf-913c-70db555791c1"
+    },
+    {
+      "id": "C3",
+      "paper_reference": "Theorem 1.3 / Theorem 4.1",
+      "status": "VERIFIED",
+      "confidence": "MEDIUM",
+      "scope": "Independent APC-chain, factor-calibration, and size/probability certificate",
+      "primary": "repro/claims/claim_3/verify_derivation.py",
+      "runner": "repro/claims/claim_3/run_claim.py",
+      "independent_checker": "repro/claims/claim_3/independent_check.py",
+      "negative_control": ".openresearch/artifacts/claim_3/negative_control_output.txt",
+      "evidence_dir": ".openresearch/artifacts/claim_3",
+      "historical_source_commit": "dc7b9e4f1dc7fef11078feec42fb6622acc479ee",
+      "run_id": "27db2d76-b359-4eaf-a1f0-d63b52fabc2d"
+    },
+    {
+      "id": "C4",
+      "paper_reference": "Theorem 2.2",
+      "status": "FALSIFIED",
+      "confidence": "HIGH",
+      "scope": "Literal unqualified theorem statement under its stated quantifiers",
+      "primary": "repro/claims/claim_4/verify_counterexample.py",
+      "runner": "repro/claims/claim_4/run_claim.py",
+      "independent_checker": "repro/claims/claim_4/independent_check.py",
+      "negative_control": ".openresearch/artifacts/claim_4/negative_control_output.txt",
+      "evidence_dir": ".openresearch/artifacts/claim_4",
+      "historical_source_commit": "1f7395e8958a99f5ae9d3f383a42bd803131a13",
+      "run_id": "5a520eba-7553-472a-bc02-2c4ea6376e22"
+    },
+    {
+      "id": "C5",
+      "paper_reference": "Corollary 2.3",
+      "status": "VERIFIED",
+      "confidence": "MEDIUM",
+      "scope": "Independent cardinality, edge-case, and Appendix proof-DAG certificate",
+      "primary": "repro/claims/claim_5/verify_derivation.py",
+      "runner": "repro/claims/claim_5/run_claim.py",
+      "independent_checker": "repro/claims/claim_5/independent_check.py",
+      "negative_control": ".openresearch/artifacts/claim_5/negative_control_output.txt",
+      "evidence_dir": ".openresearch/artifacts/claim_5",
+      "historical_source_commit": "cc3d3342676acf46134e97011d0dd494a915bf30",
+      "run_id": "c5ddd8d7-6322-4bc5-960c-f2eb85112b8d"
+    },
+    {
+      "id": "C6",
+      "paper_reference": "Theorem 4.6 with Section 4.2 support-only model",
+      "status": "VERIFIED",
+      "confidence": "MEDIUM",
+      "scope": "Support-only lower-bound certificate and complete finite minimax witness",
+      "primary": "repro/claims/claim_6_current/verify_derivation.py",
+      "runner": "repro/claims/claim_6_current/run_claim.py",
+      "independent_checker": "repro/claims/claim_6_current/independent_check.py",
+      "negative_control": ".openresearch/artifacts/claim_6_current/negative_control_output.txt",
+      "evidence_dir": ".openresearch/artifacts/claim_6_current",
+      "historical_source_commit": "010147e9184825ad241fa18997bfbc72d1e86131",
+      "run_id": "239a23fe-7e6e-4a1c-8cd1-2257e0df7e20"
+    }
+  ]
+}
