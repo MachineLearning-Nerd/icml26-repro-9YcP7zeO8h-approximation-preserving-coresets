@@ -21,7 +21,7 @@ The bundle is a local recovery artifact, not a repository file. It contains the 
 
 ## Old-to-new branch map
 
-| Old public branch | Source tip before rewrite | Final branch | Final tip | Role |
+| Old public branch | Source tip before rewrite | Final branch | Normalized anchor | Role |
 | --- | --- | --- | --- | --- |
 | main | 2515878055bd6b1cd51d4af8ae4e0312d65e51f9 | main | d77db5a32db6e237f84c55fb0b5fcaf00d91edcc | Canonical published surface |
 | orx/historical-judged-toy-baseline | 3c12055d78476c6d835b7bdd3708b29f8e1267fa | baseline/historical-toy | 10877f68da72cdf572aed6c296dcaa887060675f | Frozen six-check numerical baseline |
@@ -35,6 +35,8 @@ The bundle is a local recovery artifact, not a repository file. It contains the 
 | orx/evaluator-visible-cumulative-release-candidate | bef3d762a11de4cf0781cd48ff237a61453fcaff | release/evaluator-visible | c16b5e2f114b03ba40e9c474c4f895a98e8fd9aa | Cumulative evaluator-facing package |
 | orx/final-release-and-post-publication-gate | 2525f491ab5197603ccfa59427637a090de31206 | release/final-gate | f287fec3e8d0e3fe97f62b1fdcfb10d2d1c1375e | Frozen cumulative run and gate |
 | publication/space-85fdefde | 2515878055bd6b1cd51d4af8ae4e0312d65e51f9 | release/space-manifest | 70eb97842bff5268e7e17ae915658dc296c338db | Published Space manifest mirror |
+
+The fourth column records the normalized branch anchor captured while this audit table was written. It is the current tip for every non-main branch. The main branch moved once more to commit this table and its manifest hash; the authoritative final main tip is the remote readback and fresh-clone check described below.
 
 ## Final branch policy
 
