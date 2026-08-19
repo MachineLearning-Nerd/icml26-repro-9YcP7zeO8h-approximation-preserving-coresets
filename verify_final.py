@@ -35,9 +35,12 @@ REQUIRED_FILES = {
     "BRANCH_AUDIT.md",
     "SOURCE_AUDIT.md",
     "ENVIRONMENT.md",
+    "REPORT.md",
     "AUTHOR_THANK_YOU.md",
     "CITATION.cff",
     "claims.json",
+    "reproduction_verdicts.json",
+    "AUTONOMOUS_STATE.json",
     "EVIDENCE_MANIFEST.json",
     "space_patch/logbook.json",
     "space_patch/pages/current-verification/page.md",
@@ -102,6 +105,36 @@ def main() -> int:
                         f"{row['id']} missing evidence file: "
                         f"{row['evidence_dir']}/{filename}"
                     )
+
+        verdicts_path = ROOT / "reproduction_verdicts.json"
+        if verdicts_path.is_file():
+            verdicts = json.loads(verdicts_path.read_text(encoding="utf-8"))
+            if verdicts.get("repository") != "MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit":
+                failures.append("reproduction verdict repository differs")
+            if verdicts.get("overall_verdict") != "MIXED_RESULTS":
+                failures.append("reproduction verdict overall status differs")
+            if verdicts.get("publication_allowed") is not False:
+                failures.append("reproduction publication gate changed")
+            verdict_rows = verdicts.get("claims", [])
+            verdict_statuses = {row.get("id"): row.get("status") for row in verdict_rows}
+            if verdict_statuses != statuses:
+                failures.append(f"reproduction verdict status map differs: {verdict_statuses}")
+        else:
+            failures.append("missing reproduction_verdicts.json")
+
+        state_path = ROOT / "AUTONOMOUS_STATE.json"
+        if state_path.is_file():
+            state = json.loads(state_path.read_text(encoding="utf-8"))
+            if state.get("phase") != "published_and_verified":
+                failures.append("autonomous state is not final")
+            if state.get("overall_verdict") != "MIXED_RESULTS":
+                failures.append("autonomous state overall status differs")
+            if state.get("publication_allowed") is not False:
+                failures.append("autonomous state publication gate changed")
+            if not state.get("last_known_git_commit"):
+                failures.append("autonomous state has no last-known commit")
+        else:
+            failures.append("missing AUTONOMOUS_STATE.json")
     else:
         claims = {}
 

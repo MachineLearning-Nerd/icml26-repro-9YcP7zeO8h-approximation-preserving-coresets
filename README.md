@@ -95,6 +95,7 @@ The exact old-to-new mapping, source tips, and final remote invariants are in [B
 - notebooks/approximation_preserving_coresets.py is the tutorial-style executable notebook.
 - STATUS.md, CLAIM_EVIDENCE.md, SOURCE_AUDIT.md, ENVIRONMENT.md, and BRANCH_AUDIT.md explain what is and is not established.
 - CITATION.cff and AUTHOR_THANK_YOU.md provide attribution and acknowledgement guidance.
+- REPORT.md, reproduction_verdicts.json, and AUTONOMOUS_STATE.json record the final scoped verdict, machine-readable claim statuses, and publication state.
 
 ## Citation
 

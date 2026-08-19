@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit",
+  "paper": {
+    "title": "Approximation Preserving Coresets",
+    "arxiv": "2606.17316v1",
+    "openreview": "9YcP7zeO8h"
+  },
+  "overall_verdict": "MIXED_RESULTS",
+  "publication_allowed": false,
+  "claims": [
+    {"id": "C1", "status": "VERIFIED", "confidence": "HIGH", "scope": "Exact APC semantics on the complete declared finite domain."},
+    {"id": "C2", "status": "VERIFIED", "confidence": "MEDIUM", "scope": "Euclidean APC factor, witness-count, probability, and lifting certificates."},
+    {"id": "C3", "status": "VERIFIED", "confidence": "MEDIUM", "scope": "Arbitrary-metric APC chain, factor calibration, and size/probability certificate."},
+    {"id": "C4", "status": "FALSIFIED", "confidence": "HIGH", "scope": "Literal unqualified Theorem 2.2 statement under its stated quantifiers."},
+    {"id": "C5", "status": "VERIFIED", "confidence": "MEDIUM", "scope": "Finite-metric strong-coreset cardinality and proof-DAG certificate."},
+    {"id": "C6", "status": "VERIFIED", "confidence": "MEDIUM", "scope": "Support-only lower-bound certificate and finite minimax witness."}
+  ],
+  "limitations": [
+    "The real-data and runtime experiments are not reproduced.",
+    "The official implementation was inaccessible at audit time and is not treated as local evidence.",
+    "The analytic certificates are not a proof-assistant formalization of every source lemma."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "openreview_id": "9YcP7zeO8h",
+  "phase": "published_and_verified",
+  "next_action": "select_next_icml_repository",
+  "active_run_ids": [],
+  "completed_milestones": [
+    "paper_and_source_pins",
+    "claim_contracts_and_independent_checkers",
+    "purpose_based_branch_normalization",
+    "standardized_dossier_published",
+    "dossier_manifest_and_final_verifier",
+    "fresh_clone_verification",
+    "machine_readable_reproduction_verdicts"
+  ],
+  "failed_attempts": [],
+  "claim_attempt_counts": {
+    "C1": 1,
+    "C2": 1,
+    "C3": 1,
+    "C4": 1,
+    "C5": 1,
+    "C6": 1
+  },
+  "last_checkpoint": "2026-08-19T13:11:13+05:30",
+  "last_known_git_commit": "2a48759591fc95f6c49cea91a29cf09b67dfa93a",
+  "publication_allowed": false,
+  "overall_verdict": "MIXED_RESULTS",
+  "compute_policy": "Local exact/symbolic checks only; no paid or remote compute is required for dossier verification.",
+  "github_repository": "https://github.com/MachineLearning-Nerd/icml26-approximation-preserving-coresets-proof-audit",
+  "former_github_repository": "https://github.com/MachineLearning-Nerd/icml26-repro-9YcP7zeO8h-approximation-preserving-coresets",
+  "intended_repository_name": "icml26-approximation-preserving-coresets-proof-audit",
+  "claim_statuses": {
+    "C1": "VERIFIED",
+    "C2": "VERIFIED",
+    "C3": "VERIFIED",
+    "C4": "FALSIFIED",
+    "C5": "VERIFIED",
+    "C6": "VERIFIED"
+  },
+  "dossier_files": [
+    "CLAIM_EVIDENCE.md",
+    "SOURCE_AUDIT.md",
+    "ENVIRONMENT.md",
+    "REPORT.md",
+    "BRANCH_AUDIT.md",
+    "CITATION.cff",
+    "AUTHOR_THANK_YOU.md",
+    "claims.json",
+    "reproduction_verdicts.json",
+    "EVIDENCE_MANIFEST.json",
+    "verify_final.py"
+  ]
+}
