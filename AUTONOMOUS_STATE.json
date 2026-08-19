@@ -22,8 +22,8 @@
     "C5": 1,
     "C6": 1
   },
-  "last_checkpoint": "2026-08-19T13:11:13+05:30",
-  "last_known_git_commit": "2a48759591fc95f6c49cea91a29cf09b67dfa93a",
+  "last_checkpoint": "2026-08-19T13:14:37+05:30",
+  "last_known_git_commit": "fa1b0daf291cb7612b6cb8ca66701d1a0e703a45",
   "publication_allowed": false,
   "overall_verdict": "MIXED_RESULTS",
   "compute_policy": "Local exact/symbolic checks only; no paid or remote compute is required for dossier verification.",
